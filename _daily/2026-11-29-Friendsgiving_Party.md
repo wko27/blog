@@ -60,4 +60,3 @@ TODAY:
 
 LEARNINGS:
 * when Jackie gets sick, I sleep on the couch so my snoring doesn't wake her up
-* when I get sick, I sleep on the couch so my snoring doesn't wake her up
